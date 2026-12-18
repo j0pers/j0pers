@@ -38,7 +38,7 @@ A proxy infrastructure SaaS platform built from the ground up.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/evgenii-kireev" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" width="40" height="40"/></a>
-  <a href="https://twitter.com/jo_coders" target="_blank"><img src="https://img.icons8.com/color/48/000000/twitter--v1.png" width="40" height="40"/></a>
+  <a href="https://x.com/J0pers" target="_blank"><img src="https://img.icons8.com/color/48/000000/twitter--v1.png" width="40" height="40"/></a>
   <a href="mailto:jocodersapp@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" width="40" height="40"/></a>
   <a href="https://github.com/jocoders" target="_blank"><img src="https://img.icons8.com/fluency/48/000000/github.png" width="40" height="40"/></a>
   <a href="https://t.me/sp4ceg" target="_blank"><img src="https://img.icons8.com/color/48/000000/telegram-app--v1.png" width="40" height="40"/></a>

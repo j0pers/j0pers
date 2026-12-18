@@ -8,7 +8,7 @@
 ### 🧑‍💻 About me
 
 - 🌏 Based in Asia
-- 💻 Software Engineer with 7+ years of experience
+- 💻 Software Engineer with 8+ years of experience
 - 🚀 Co-Founder & Engineer at **[ProxyLayer](https://proxylayer.io)**
 - ⚙️ Building scalable SaaS platforms, network infrastructure, and distributed systems
 - 🌐 Developing high-performance proxy infrastructure using Go and Python

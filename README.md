@@ -128,13 +128,16 @@ A proxy infrastructure SaaS platform built from the ground up.
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" width="40" height="40" alt="Android"/>
 </p>
 
+
 ### 🔹 Web3 / Blockchain
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/solidity/solidity-original.svg" width="40" height="40" alt="Solidity"/>
-  <img src="https://getfoundry.sh/foundry-logo.png" width="40" height="40" alt="Foundry"/>
-  <img src="https://wagmi.sh/logo-light.svg" width="100" height="100" alt="Wagmi"/>
-  <img src="https://hardhat.org/images/hardhat-logo-dark.svg" width="180" height="180" alt="Hardhat"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/solidity/solidity-original.svg" width="40" height="40" alt="Solidity" title="Solidity"/>
+  <img src="https://getfoundry.sh/foundry-logo.png" width="40" height="40" alt="Foundry" title="Foundry"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hardhat/hardhat-original.svg" width="40" height="40" alt="Hardhat" title="Hardhat"/>
+  <img src="https://cdn.simpleicons.org/wagmi" width="40" height="40" alt="Wagmi" title="Wagmi"/>
+  <img src="https://cdn.simpleicons.org/ethereum/627EEA" width="40" height="40" alt="Ethereum" title="Ethereum"/>
+  <img src="https://cdn.simpleicons.org/ethers/2535A0" width="40" height="40" alt="Ethers.js" title="Ethers.js"/>
 </p>
 
 ---

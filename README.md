@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋 I'm Evgenii Kireev</h1>
+<h1 align="center">👋 Hi, I'm Evgenii Kireev</h1>
 
 <h3 align="center">
   Software Engineer | SaaS Founder | Backend & Infrastructure

@@ -1,5 +1,5 @@
 
-<h1 align="center">👋 Hi, I'm J0pers</h1>
+<h1 align="center">👋 Hi, I'm jopers</h1>
 
 <h3 align="center">
   Software Engineer | SaaS Founder | Backend & Infrastructure
